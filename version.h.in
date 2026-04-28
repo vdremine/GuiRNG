@@ -1,0 +1,19 @@
+#pragma once
+#include <cstddef>
+#include <string>
+
+namespace qotlabs 
+{
+namespace guirng
+{
+namespace version 
+{
+constexpr size_t major          = ${VERSION_MAJOR};
+constexpr size_t minor          = ${VERSION_MINOR};
+constexpr size_t patch          = ${VERSION_PATCH};
+constexpr size_t tweak          = ${VERSION_TWEAK};
+constexpr const char* str       = "${VERSION}";
+constexpr const char* buildType = "${CMAKE_BUILD_TYPE}";    
+} 
+} 
+} 
